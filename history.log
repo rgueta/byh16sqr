@@ -1,0 +1,21 @@
+2024-07-07 00:43:36,477 ERROR __main__ <class 'OSError'>
+2024-07-10 15:00:36,135 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9dd0d9d0>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-10 15:00:42,382 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9dd100f0>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-11 05:25:40,976 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9c5459d0>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-11 05:25:47,536 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9e60d830>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-14 09:02:35,061 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9dd1aef0>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-18 19:41:28,925 ERROR __main__ 
+2024-07-19 01:37:17,626 ERROR __main__ 0
+2024-07-19 01:42:28,023 ERROR __main__ 0
+2024-07-19 01:46:52,793 ERROR __main__ 0
+2024-07-19 01:50:58,854 ERROR __main__ None
+2024-07-23 06:03:46,443 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/8A1426/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9d79f370>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-23 06:03:52,113 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/8A1426/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9d79fcb0>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-07-23 23:02:19,547 ERROR __main__ HTTPConnectionPool(host='192.168.8.149', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9ceeb6d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2024-07-30 18:19:46,240 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codes/activeCode/3CB430/66671fc84687bcaaf40001d0 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9e7ee3f0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2024-08-05 03:40:03,394 ERROR __main__ ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2024-08-05 03:44:52,410 ERROR __main__ ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2024-10-05 01:45:17,183 ERROR __main__ HTTPConnectionPool(host='192.168.1.184', port=5500): Max retries exceeded with url: /api/codeEvent/newJustCode/3CB430 (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x9cef4b70>: Failed to establish a new connection: [Errno 113] No route to host'))
+2024-10-31 02:37:57,427 ERROR __main__ <class 'OSError'>
+2024-11-06 01:05:13,470 ERROR __main__ <class 'OSError'>
+2024-11-15 14:19:40,599 ERROR __main__ <class 'OSError'>
